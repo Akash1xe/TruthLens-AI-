@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TruthLens AI | User Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-on-surface": "#eef0ff",
+              "on-primary-container": "#c4d1ff",
+              "on-secondary-fixed": "#07006c",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary-container": "#5debaf",
+              "inverse-primary": "#b4c5ff",
+              "outline-variant": "#c5c5d4",
+              "on-surface-variant": "#454652",
+              "secondary-fixed-dim": "#c0c1ff",
+              "secondary": "#4648d4",
+              "on-tertiary": "#ffffff",
+              "on-primary-fixed": "#00174b",
+              "on-primary": "#ffffff",
+              "tertiary": "#004e33",
+              "on-background": "#131b2e",
+              "surface-variant": "#dae2fd",
+              "error-container": "#ffdad6",
+              "surface-container-high": "#e2e7ff",
+              "surface": "#faf8ff",
+              "surface-bright": "#faf8ff",
+              "on-error": "#ffffff",
+              "on-surface": "#131b2e",
+              "tertiary-fixed": "#6ffbbe",
+              "tertiary-container": "#006846",
+              "background": "#faf8ff",
+              "on-primary-fixed-variant": "#003ea8",
+              "outline": "#757684",
+              "secondary-container": "#6063ee",
+              "error": "#ba1a1a",
+              "surface-container-low": "#f2f3ff",
+              "surface-container-highest": "#dae2fd",
+              "tertiary-fixed-dim": "#4edea3",
+              "on-tertiary-fixed": "#002113",
+              "primary-fixed": "#dbe1ff",
+              "surface-tint": "#0053db",
+              "on-secondary-fixed-variant": "#2f2ebe",
+              "on-secondary-container": "#fffbff",
+              "primary-container": "#004fd2",
+              "surface-dim": "#d2d9f4",
+              "surface-container": "#eaedff",
+              "on-tertiary-fixed-variant": "#005236",
+              "secondary-fixed": "#e1e0ff",
+              "primary": "#003aa0",
+              "inverse-surface": "#283044",
+              "on-error-container": "#93000a",
+              "on-secondary": "#ffffff",
+              "primary-fixed-dim": "#b4c5ff"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-nav {
+        background: rgba(255, 255, 255, 0.8);
+        backdrop-filter: blur(16px);
+      }
+      .editorial-shadow {
+        shadow-[0_8px_32px_0_rgba(19,27,46,0.04)];
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #faf8ff;
+        color: #131b2e;
+      }
+      h1, h2, h3 {
+        font-family: 'Manrope', sans-serif;
+      }
+    </style>
+</head>
+<body class="bg-background text-on-background">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md shadow-[0_8px_32px_0_rgba(19,27,46,0.04)]">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-8">
+<span class="text-2xl font-black tracking-tighter text-blue-900 dark:text-white uppercase">TruthLens AI</span>
+<div class="hidden md:flex gap-6 items-center">
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-blue-600 dark:hover:text-indigo-300 transition-all duration-300 font-['Manrope'] font-bold tracking-tight text-lg" href="#">Home</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-blue-600 dark:hover:text-indigo-300 transition-all duration-300 font-['Manrope'] font-bold tracking-tight text-lg" href="#">Analyze</a>
+<a class="text-blue-700 dark:text-indigo-300 border-b-2 border-blue-700 dark:border-indigo-400 pb-1 font-['Manrope'] font-bold tracking-tight text-lg" href="#">Dashboard</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-blue-600 dark:hover:text-indigo-300 transition-all duration-300 font-['Manrope'] font-bold tracking-tight text-lg" href="#">About</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-2 px-3 py-1 bg-surface-container-low rounded-full">
+<span class="material-symbols-outlined text-sm text-primary" data-icon="account_balance_wallet">account_balance_wallet</span>
+<span class="text-xs font-bold font-label uppercase tracking-wider text-on-surface-variant">42 Credits</span>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="close-up portrait of a professional man in a clean studio setting with neutral lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkqagKbbhVaDCJJCZDZ3aE5VRPs2Q3XgZbgiUoVat7ibT1cLxa0KDL3RUq9Ydg6KdyqDZsSC3cecRplvN5mmZF86Omfpcq-yt81miQvQBchbRajrr10zq-cPnuQShuxBCdhbYOoyhL4B0eT7k5b5wcdSlswo_gWekAUkRckpJJAznLcOEsXBvUOigoK3Ymh9TPTeb1uec8I1NZpMMan-1DQIyB6QrPv_tH_FebJY-NfZaK0eQpB5sTFPJQ7rocaC6_P4B4WAZBeA"/>
+</div>
+</div>
+</div>
+</nav>
+<main class="pt-24 pb-12 px-6 max-w-screen-2xl mx-auto">
+<!-- Dashboard Header -->
+<header class="mb-12">
+<h1 class="text-4xl md:text-5xl font-extrabold tracking-tight text-on-surface mb-2">Editorial Intelligence</h1>
+<p class="text-on-surface-variant text-lg max-w-2xl">Monitor your digital footprint, track news veracity, and manage your analytical capacity from a centralized hub.</p>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Sidebar / Analytics (Left Col) -->
+<aside class="lg:col-span-4 space-y-8">
+<!-- Usage Card -->
+<section class="bg-surface-container-low p-8 rounded-xl">
+<h3 class="font-label text-xs uppercase tracking-widest text-primary font-bold mb-6">Subscription Status</h3>
+<div class="space-y-6">
+<div class="flex justify-between items-end">
+<div>
+<p class="text-on-surface-variant text-sm mb-1 font-body">Total Analyzed</p>
+<p class="text-3xl font-black font-headline">1,284 <span class="text-sm font-medium text-on-surface-variant">articles</span></p>
+</div>
+<div class="text-right">
+<p class="text-on-surface-variant text-sm mb-1 font-body">Daily Quota</p>
+<p class="text-xl font-bold font-headline text-secondary">85%</p>
+</div>
+</div>
+<div class="w-full h-1 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-r from-primary to-secondary" style="width: 85%"></div>
+</div>
+<div class="flex items-center gap-4 pt-2">
+<button class="flex-1 py-3 bg-gradient-to-r from-primary to-secondary text-white rounded-md font-label text-xs font-bold uppercase tracking-widest transition-transform active:scale-95">Upgrade Plan</button>
+<button class="flex-1 py-3 bg-surface-container-high text-on-surface rounded-md font-label text-xs font-bold uppercase tracking-widest">View Billing</button>
+</div>
+</div>
+</section>
+<!-- Data Clarity Section (Pie Chart Simulation) -->
+<section class="bg-white p-8 rounded-xl shadow-[0_8px_32px_0_rgba(19,27,46,0.04)]">
+<h3 class="font-label text-xs uppercase tracking-widest text-primary font-bold mb-8">Credibility Distribution</h3>
+<div class="flex justify-center mb-8 relative">
+<!-- Simulated Pie Chart -->
+<div class="w-48 h-48 rounded-full border-[12px] border-surface-container-low relative flex items-center justify-center">
+<div class="absolute inset-0 rounded-full border-[12px] border-tertiary-container" style="clip-path: polygon(50% 50%, 50% 0%, 100% 0%, 100% 100%, 0% 100%, 0% 40%)"></div>
+<div class="text-center">
+<p class="text-4xl font-black font-headline">72%</p>
+<p class="text-xs font-bold font-label uppercase text-on-surface-variant">Verified</p>
+</div>
+</div>
+</div>
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-tertiary-container"></div>
+<span class="text-sm font-medium">Verified Truth</span>
+</div>
+<span class="text-sm font-bold">924</span>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-error-container"></div>
+<span class="text-sm font-medium">Misinformation</span>
+</div>
+<span class="text-sm font-bold">212</span>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-surface-container-highest"></div>
+<span class="text-sm font-medium">Inconclusive</span>
+</div>
+<span class="text-sm font-bold">148</span>
+</div>
+</div>
+</section>
+</aside>
+<!-- Search History & Filters (Right Col) -->
+<div class="lg:col-span-8 space-y-8">
+<!-- Filters Bar -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div class="flex items-center gap-2 bg-surface-container-low p-1 rounded-lg w-fit">
+<button class="px-6 py-2 bg-white text-on-surface shadow-sm rounded font-label text-xs font-bold uppercase tracking-widest transition-all">All History</button>
+<button class="px-6 py-2 text-on-surface-variant hover:text-on-surface font-label text-xs font-bold uppercase tracking-widest transition-all">Verified</button>
+<button class="px-6 py-2 text-on-surface-variant hover:text-on-surface font-label text-xs font-bold uppercase tracking-widest transition-all">Disputed</button>
+</div>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline" data-icon="search">search</span>
+<input class="pl-10 pr-4 py-2 bg-transparent border-0 border-b-2 border-outline-variant focus:ring-0 focus:border-primary transition-all text-sm w-full md:w-64 font-body" placeholder="Search archives..." type="text"/>
+</div>
+</div>
+<!-- History Grid -->
+<div class="space-y-12">
+<!-- Article Card 1 -->
+<div class="group grid md:grid-cols-[180px_1fr] gap-8 items-start">
+<div class="aspect-[4/3] rounded-lg overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="professional high-angle shot of a digital tablet displaying complex data charts in a minimalist architectural office space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZXNFptlalLzvIJPURObJY3449PSZWcEjSiAgxhgveHepT_vT920_oIgXLVInhOvOMzVj51qG1O17WJ7UYQDvTkjsHdNSLTy7x_mjwBLw0cCVOdE9TKBRMMHerhyD92QyF8wN1AZPRdlOQdjyY8KSvehpu2jiE-4oqKt4O20LfYlnw2fT7p64iG39WmZGT5e3ftZyAGVwuEV_-NrTNONRlKiuxOuJlCHqBv-USFLVZM-aDrPKQBZkIULWHuUgfC_FB-WSjKMHSTA"/>
+</div>
+<div class="flex flex-col h-full">
+<div class="flex items-center gap-3 mb-3">
+<span class="px-3 py-1 bg-tertiary-container text-[10px] font-bold font-label text-on-tertiary-fixed uppercase tracking-widest rounded-full">Verified</span>
+<span class="text-[10px] font-bold font-label text-outline uppercase tracking-widest">Oct 24, 2024</span>
+</div>
+<h3 class="text-2xl font-bold font-headline text-on-surface mb-2 leading-tight group-hover:text-primary transition-colors">The Economic Impact of Decentralized Energy Grids in Urban Development</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2 mb-4 font-body">Our analysis confirms the underlying data regarding the grid efficiency improvements cited in recent legislative proposals...</p>
+<div class="mt-auto flex items-center gap-4">
+<button class="text-xs font-bold font-label text-primary uppercase tracking-widest hover:underline decoration-2 underline-offset-4">Full Report</button>
+<button class="text-xs font-bold font-label text-outline hover:text-on-surface uppercase tracking-widest">Export PDF</button>
+</div>
+</div>
+</div>
+<!-- Article Card 2 -->
+<div class="group grid md:grid-cols-[180px_1fr] gap-8 items-start">
+<div class="aspect-[4/3] rounded-lg overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="dramatic lighting on a stacks of old newspapers with a single modern smartphone showing a glowing screen in the foreground" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBic_LjGsrunlq6cvkP9NhQabxj4TERa3OA4cTrkXo5a2Pqehi-UTjLtznLt5T46BKXzbqvkpADOLmzXB7aMLv234fKzbiu1m6cUTmd6cTqsfgZnny1SUSurWY2K91BQnMIBt94zHxjqSWPptwHeXkFAGo-wAE98VaWfLbcgqWrvh384XnkJDjSafBVcRTWsWCCRaWCIy9JjfKU9zT9CrZ9akpzQk3sbLk7Pybh17M7rH3NWvV4RmEzQzPCVp4DmlpthHP-RXhHEw"/>
+</div>
+<div class="flex flex-col h-full">
+<div class="flex items-center gap-3 mb-3">
+<span class="px-3 py-1 bg-error-container text-[10px] font-bold font-label text-on-error-container uppercase tracking-widest rounded-full">Disputed</span>
+<span class="text-[10px] font-bold font-label text-outline uppercase tracking-widest">Oct 22, 2024</span>
+</div>
+<h3 class="text-2xl font-bold font-headline text-on-surface mb-2 leading-tight group-hover:text-error transition-colors">Claims of Global Water Shortage Myths Debunked by Anonymous Sources</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2 mb-4 font-body">TruthLens AI flagged this article for lack of verifiable citations and circular referencing. The primary source remains untraceable...</p>
+<div class="mt-auto flex items-center gap-4">
+<button class="text-xs font-bold font-label text-error uppercase tracking-widest hover:underline decoration-2 underline-offset-4">View Redlines</button>
+<button class="text-xs font-bold font-label text-outline hover:text-on-surface uppercase tracking-widest">Archive</button>
+</div>
+</div>
+</div>
+<!-- Article Card 3 -->
+<div class="group grid md:grid-cols-[180px_1fr] gap-8 items-start">
+<div class="aspect-[4/3] rounded-lg overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="abstract satellite view of city lights at night forming intricate glowing neural patterns and connection points" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDP2GUD1FPZQjhmZqPPMQt1oWo-rovUNKJP6fPrNX1xKcyzVbOS6SawXGCCBBDwHA0YiZYWFDYO7cBFTf1nnwnM7JDHiQi1wKXn8UxPyob0MC9BwLQCgPJenQy7_-oUBXVVkongeuTuFoAFFWBK2R4KveBillNqAmV7kl9TTZuJVR8Y74cLaFu3tdna5VPHh4b88MIYrDH_ULtYpL8Kf93T_Ajb9zKBrG5fSLpyi43qEo_18KJdjupHEBdy6YvB2y2_hx8ohqDW3A"/>
+</div>
+<div class="flex flex-col h-full">
+<div class="flex items-center gap-3 mb-3">
+<span class="px-3 py-1 bg-surface-container-highest text-[10px] font-bold font-label text-on-surface-variant uppercase tracking-widest rounded-full">Unverified</span>
+<span class="text-[10px] font-bold font-label text-outline uppercase tracking-widest">Oct 19, 2024</span>
+</div>
+<h3 class="text-2xl font-bold font-headline text-on-surface mb-2 leading-tight group-hover:text-primary transition-colors">Breakthroughs in Fusion Technology: A Deep Dive into the ITER Progress</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2 mb-4 font-body">Insufficient data for a definitive verdict. Cross-referencing technical whitepapers with recent press releases shows inconsistencies in timelines...</p>
+<div class="mt-auto flex items-center gap-4">
+<button class="text-xs font-bold font-label text-primary uppercase tracking-widest hover:underline decoration-2 underline-offset-4">Detailed Analysis</button>
+<button class="text-xs font-bold font-label text-outline hover:text-on-surface uppercase tracking-widest">Mark as Read</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Load More Asymmetric Spacer -->
+<div class="flex justify-start pt-8 pb-16">
+<button class="flex items-center gap-4 group">
+<div class="w-12 h-px bg-primary transition-all group-hover:w-24"></div>
+<span class="text-xs font-bold font-label uppercase tracking-widest">View Complete Archive</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-950 w-full pt-16 pb-8">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-2 gap-12">
+<div>
+<span class="font-['Manrope'] font-bold text-xl uppercase tracking-widest text-blue-900 dark:text-white">TruthLens AI</span>
+<p class="mt-4 text-slate-500 dark:text-slate-500 font-['Inter'] text-sm leading-relaxed max-w-sm">The Digital Curator Framework. Providing intellectual rigor and transparency in an age of rapid information saturation.</p>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div class="space-y-4">
+<h4 class="text-blue-900 dark:text-blue-100 font-bold text-sm">Transparency</h4>
+<nav class="flex flex-col gap-2">
+<a class="text-slate-500 dark:text-slate-500 hover:text-blue-900 dark:hover:text-white underline-offset-4 hover:underline text-sm" href="#">Ethics Policy</a>
+<a class="text-slate-500 dark:text-slate-500 hover:text-blue-900 dark:hover:text-white underline-offset-4 hover:underline text-sm" href="#">Methodology</a>
+<a class="text-slate-500 dark:text-slate-500 hover:text-blue-900 dark:hover:text-white underline-offset-4 hover:underline text-sm" href="#">Source Transparency</a>
+</nav>
+</div>
+<div class="space-y-4">
+<h4 class="text-blue-900 dark:text-blue-100 font-bold text-sm">Resources</h4>
+<nav class="flex flex-col gap-2">
+<a class="text-slate-500 dark:text-slate-500 hover:text-blue-900 dark:hover:text-white underline-offset-4 hover:underline text-sm" href="#">Privacy</a>
+<a class="text-slate-500 dark:text-slate-500 hover:text-blue-900 dark:hover:text-white underline-offset-4 hover:underline text-sm" href="#">API Access</a>
+</nav>
+</div>
+</div>
+</div>
+<div class="bg-slate-100 dark:bg-slate-900 h-px w-full my-8"></div>
+<div class="max-w-7xl mx-auto px-8 text-center md:text-left">
+<p class="text-slate-500 dark:text-slate-500 text-sm">© 2024 TruthLens AI. The Digital Curator Framework.</p>
+</div>
+</footer>
+</body></html>

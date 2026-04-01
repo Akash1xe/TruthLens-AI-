@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TruthLens AI Browser Extension</title>
+<!-- Google Fonts: Manrope & Inter -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-on-surface": "#eef0ff",
+              "on-primary-container": "#c4d1ff",
+              "on-secondary-fixed": "#07006c",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary-container": "#5debaf",
+              "inverse-primary": "#b4c5ff",
+              "outline-variant": "#c5c5d4",
+              "on-surface-variant": "#454652",
+              "secondary-fixed-dim": "#c0c1ff",
+              "secondary": "#4648d4",
+              "on-tertiary": "#ffffff",
+              "on-primary-fixed": "#00174b",
+              "on-primary": "#ffffff",
+              "tertiary": "#004e33",
+              "on-background": "#131b2e",
+              "surface-variant": "#dae2fd",
+              "error-container": "#ffdad6",
+              "surface-container-high": "#e2e7ff",
+              "surface": "#faf8ff",
+              "surface-bright": "#faf8ff",
+              "on-error": "#ffffff",
+              "on-surface": "#131b2e",
+              "tertiary-fixed": "#6ffbbe",
+              "tertiary-container": "#006846",
+              "background": "#faf8ff",
+              "on-primary-fixed-variant": "#003ea8",
+              "outline": "#757684",
+              "secondary-container": "#6063ee",
+              "error": "#ba1a1a",
+              "surface-container-low": "#f2f3ff",
+              "surface-container-highest": "#dae2fd",
+              "tertiary-fixed-dim": "#4edea3",
+              "on-tertiary-fixed": "#002113",
+              "primary-fixed": "#dbe1ff",
+              "surface-tint": "#0053db",
+              "on-secondary-fixed-variant": "#2f2ebe",
+              "on-secondary-container": "#fffbff",
+              "primary-container": "#004fd2",
+              "surface-dim": "#d2d9f4",
+              "surface-container": "#eaedff",
+              "on-tertiary-fixed-variant": "#005236",
+              "secondary-fixed": "#e1e0ff",
+              "primary": "#003aa0",
+              "inverse-surface": "#283044",
+              "on-error-container": "#93000a",
+              "on-secondary": "#ffffff",
+              "primary-fixed-dim": "#b4c5ff"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.signature-gradient {
+    background: linear-gradient(135deg, #003aa0 0%, #4648d4 100%)
+    }
+.glass-effect {
+    backdrop-filter: blur(16px);
+    background-color: rgba(255, 255, 255, 0.85)
+    }
+body {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuD83Ta2OWiuEdIdZJq4-qPI1IhjlKqkwpsbP9k6EEijmeNRab1jUEy_lkG78i6kaRKUKG_xgANUgwjsBRQZfbUe37IgkpVhcmTfM1NvvYRHWhgKY11wfPlTvMz0DykwnFXZcaLeeZqAjY_Pd2LqlskJfckilWCtmYvMmXLkkjzGdsfap2RvGnSt4ZZSCzpalftNI4kQiC5nSRdt3X3fWCCR9GbYtBhibbV15Fv5Bq-8Z7onChrBOmWwRD0QyrlFlb_j-l-kkSMJhA);
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center
+    }
+/* Mimic extension window sizing */
+.extension-shell {
+    width: 350px
+    }</style>
+</head>
+<body class="bg-background text-on-background font-body">
+<!-- Browser Extension Mini-Panel -->
+<div class="extension-shell relative">
+<div class="bg-surface-container-lowest shadow-[0_8px_32px_0_rgba(19,27,46,0.12)] rounded-xl overflow-hidden border border-outline-variant/15">
+<!-- Header: Logo Mini -->
+<header class="flex justify-between items-center px-5 py-4 bg-surface-container-low/50">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 signature-gradient rounded flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-[16px]" style="font-variation-settings: 'FILL' 1;">lens_blur</span>
+</div>
+<span class="font-headline font-extrabold tracking-tighter text-primary text-base">TruthLens AI</span>
+</div>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">settings</span>
+</button>
+</header>
+<!-- Main Content Area -->
+<main class="p-6 space-y-6">
+<!-- Verdict Section: Asymmetric Editorial Layout -->
+<div class="space-y-1">
+<span class="font-label text-[10px] uppercase tracking-[0.1em] text-outline font-bold">Current Page Verdict</span>
+<div class="flex items-baseline justify-between">
+<div class="bg-tertiary-container text-on-tertiary-fixed px-3 py-1 rounded-full flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<span class="font-label text-xs font-bold uppercase tracking-wider">Likely Real</span>
+</div>
+</div>
+</div>
+<!-- Confidence Gauge: Minimalist Scan Aesthetic -->
+<div class="space-y-3">
+<div class="flex justify-between items-end">
+<div class="space-y-0.5">
+<div class="text-3xl font-headline font-bold text-on-surface tracking-tight">94.8%</div>
+<div class="text-[11px] text-on-surface-variant font-medium">Confidence Score</div>
+</div>
+<div class="pb-1">
+<span class="material-symbols-outlined text-primary text-[24px]">query_stats</span>
+</div>
+</div>
+<!-- Linear Scan Loader (Indeterminate Style) -->
+<div class="h-[3px] w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full signature-gradient w-[94.8%]"></div>
+</div>
+</div>
+<!-- Source Context: Editorial Detail -->
+<div class="bg-surface-container-low p-4 rounded-lg space-y-3">
+<div class="flex gap-3">
+<div class="w-10 h-10 rounded-lg bg-white flex-shrink-0 flex items-center justify-center border border-outline-variant/10">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 0;">newspaper</span>
+</div>
+<div class="overflow-hidden">
+<h4 class="font-headline text-sm font-bold truncate text-on-surface">The Global Chronicle</h4>
+<p class="text-xs text-on-surface-variant leading-relaxed line-clamp-2">Consistent cross-referencing found with 12 verified news outlets.</p>
+</div>
+</div>
+</div>
+<!-- Primary CTA -->
+<button class="w-full signature-gradient text-on-primary py-3.5 rounded-xl font-label text-sm font-bold tracking-tight shadow-md hover:opacity-90 transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]">search_insights</span>
+                    Analyze this page
+                </button>
+</main>
+<!-- Footer: Navigation/Status -->
+<footer class="px-6 py-4 bg-surface-container-lowest border-t border-outline-variant/5 flex justify-between items-center">
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-tertiary-fixed-dim"></div>
+<span class="text-[10px] font-medium text-outline uppercase tracking-wide">Live Monitoring Active</span>
+</div>
+<div class="flex gap-4">
+<a class="text-on-surface-variant hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined text-[18px]">dashboard</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined text-[18px]">history</span>
+</a>
+</div>
+</footer>
+</div>
+<!-- Decorative Floating Elements -->
+<div class="absolute -top-4 -right-4 w-12 h-12 bg-secondary/10 rounded-full blur-2xl"></div>
+<div class="absolute -bottom-6 -left-6 w-20 h-20 bg-primary/5 rounded-full blur-3xl"></div>
+</div>
+<!-- Hidden Attribution for Background image generation -->
+<div class="hidden" data-alt="ultra-minimalist workspace with a clean laptop screen showing white editorial interface and soft blue shadows from a window"></div>
+</body></html>

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-on-surface": "#eef0ff",
+              "on-primary-container": "#c4d1ff",
+              "on-secondary-fixed": "#07006c",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary-container": "#5debaf",
+              "inverse-primary": "#b4c5ff",
+              "outline-variant": "#c5c5d4",
+              "on-surface-variant": "#454652",
+              "secondary-fixed-dim": "#c0c1ff",
+              "secondary": "#4648d4",
+              "on-tertiary": "#ffffff",
+              "on-primary-fixed": "#00174b",
+              "on-primary": "#ffffff",
+              "tertiary": "#004e33",
+              "on-background": "#131b2e",
+              "surface-variant": "#dae2fd",
+              "error-container": "#ffdad6",
+              "surface-container-high": "#e2e7ff",
+              "surface": "#faf8ff",
+              "surface-bright": "#faf8ff",
+              "on-error": "#ffffff",
+              "on-surface": "#131b2e",
+              "tertiary-fixed": "#6ffbbe",
+              "tertiary-container": "#006846",
+              "background": "#faf8ff",
+              "on-primary-fixed-variant": "#003ea8",
+              "outline": "#757684",
+              "secondary-container": "#6063ee",
+              "error": "#ba1a1a",
+              "surface-container-low": "#f2f3ff",
+              "surface-container-highest": "#dae2fd",
+              "tertiary-fixed-dim": "#4edea3",
+              "on-tertiary-fixed": "#002113",
+              "primary-fixed": "#dbe1ff",
+              "surface-tint": "#0053db",
+              "on-secondary-fixed-variant": "#2f2ebe",
+              "on-secondary-container": "#fffbff",
+              "primary-container": "#004fd2",
+              "surface-dim": "#d2d9f4",
+              "surface-container": "#eaedff",
+              "on-tertiary-fixed-variant": "#005236",
+              "secondary-fixed": "#e1e0ff",
+              "primary": "#003aa0",
+              "inverse-surface": "#283044",
+              "on-error-container": "#93000a",
+              "on-secondary": "#ffffff",
+              "primary-fixed-dim": "#b4c5ff"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .glass-nav {
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+        .editorial-shadow {
+            box-shadow: 0 8px 32px 0 rgba(19, 27, 46, 0.04);
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #faf8ff;
+            color: #131b2e;
+        }
+        h1, h2, h3, .masthead {
+            font-family: 'Manrope', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md no-border shadow-sm shadow-blue-900/5 shadow-[0_8px_32px_0_rgba(19,27,46,0.04)]">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-screen-2xl mx-auto">
+<div class="text-2xl font-black tracking-tighter text-blue-900 dark:text-white">
+                TruthLens AI
+            </div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-blue-700 dark:text-indigo-300 border-b-2 border-blue-700 dark:border-indigo-400 pb-1 font-['Manrope'] font-bold tracking-tight text-lg hover:text-blue-600 dark:hover:text-indigo-300 transition-all duration-300" href="#">Home</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium font-['Manrope'] font-bold tracking-tight text-lg hover:text-blue-600 dark:hover:text-indigo-300 transition-all duration-300" href="#">Analyze</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium font-['Manrope'] font-bold tracking-tight text-lg hover:text-blue-600 dark:hover:text-indigo-300 transition-all duration-300" href="#">Dashboard</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium font-['Manrope'] font-bold tracking-tight text-lg hover:text-blue-600 dark:hover:text-indigo-300 transition-all duration-300" href="#">About</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-slate-600 dark:text-slate-400 font-semibold px-4 py-2 hover:text-blue-900 transition-all duration-300">Login</button>
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded-md font-bold text-sm tracking-wide shadow-lg shadow-primary/20 hover:opacity-90 transition-all">Sign Up</button>
+</div>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="max-w-screen-2xl mx-auto px-6 py-16 md:py-32 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-7 space-y-8">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant text-xs font-bold tracking-widest uppercase">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+                    Now Processing 1.2M Sources Daily
+                </div>
+<h1 class="text-5xl md:text-7xl font-extrabold tracking-tight text-on-background leading-[1.1]">
+                    Detect <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Fake News</span> in Real-Time with AI
+                </h1>
+<p class="text-xl md:text-2xl text-on-surface-variant max-w-2xl leading-relaxed font-body">
+                    Analyze, verify, and understand the news with the clinical precision of our Digital Curator framework. High-fidelity intelligence for the modern reader.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 pt-4">
+<button class="px-8 py-4 bg-gradient-to-r from-primary to-secondary text-on-primary rounded-md font-bold text-lg flex items-center justify-center gap-2 transition-all hover:scale-[1.02] active:scale-95 shadow-xl shadow-primary/20">
+                        Analyze News <span class="material-symbols-outlined">analytics</span>
+</button>
+<button class="px-8 py-4 bg-surface-container-high text-on-surface rounded-md font-bold text-lg flex items-center justify-center gap-2 hover:bg-surface-container-highest transition-all">
+                        Try Demo <span class="material-symbols-outlined">play_circle</span>
+</button>
+</div>
+<div class="pt-8 flex items-center gap-6 text-sm font-medium text-outline">
+<div class="flex -space-x-3">
+<img alt="User" class="w-10 h-10 rounded-full border-2 border-surface" data-alt="professional headshot of a journalist in soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDh3npXNCRjU9C4D439KGx1H1ugnf_MK6WIHuE19EUvbg2HAwKLLt5jXDX4sdM0apYlSKx5Y2U4r6w5ZoMmy4uy6SxLlUFIb-x1X1HP-BZeq7CQUu1ZILEGxQgqlXa6lRzQL8RQ56tBeZLi5LN0xyeTQw_uyMhxrYGtSEk9Ncxqgq-gr-DO4sSR0eo6wHRVUoBrgEKBp7MhUIZ8TZXCw6-5dDkC3ZuNhu6D4qJu_oSDmO5x6y60mGsXsbkUpxiU0gqG2eHr3PLfkw"/>
+<img alt="User" class="w-10 h-10 rounded-full border-2 border-surface" data-alt="portrait of a focused news editor in a modern office environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_ltgdX-37njxq5Fa35FC1trn4OcCOlYDW3ltVhD6cvCXafIzWIKjyUgf8wl82A4aix_X0X4VeHx0fTZWSWBrCrwENC5oMBregsptide90_fxREiY9T1zWOwwbv5ingTnyaqhqDV_COI10ovfwBrdwIhQxSYoewsigt2SpNFArWZ37rSqfnT9LyLEk2fZwX4PI-bx0gRlfb-JFiVAkc6XL0D2Ehh6qeD38fPiSK4ZK4B5oM2mX4YXGd1OTqvh9FAL5ZSZbp2eOxQ"/>
+<img alt="User" class="w-10 h-10 rounded-full border-2 border-surface" data-alt="close-up of a smiling academic researcher with a clean background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuXoJVUGCJqERhWZ0HbZikBTD7lm9I9HFlktc-qjFBxcyX_4-52Bu-UYORHQ4BEKZs8r72_65EiFP3vhFDxwH9d4GrsZaUlYyBLlKx6DjGjj2KcVw1364RcrS5Vr30R7ukJCXnTLmWjBUQf4_bDO5zbprrTo51tjvR-yuMmCr47x5WmgYPbO1S0gQvLDHRQHmS_Ykp49046cKk6RhFrbEGGDrQDYZBtIfOe7HLi9AYEcX3UhVwLDzhLyRnn4GWZ0SeBsHTV8_x1g"/>
+</div>
+<span>Trusted by 50k+ information professionals</span>
+</div>
+</div>
+<!-- Visual Component: Bento-style AI Analysis -->
+<div class="lg:col-span-5 relative">
+<div class="relative z-10 grid grid-cols-2 gap-4">
+<!-- Analysis Card 1 -->
+<div class="col-span-2 bg-surface-container-lowest editorial-shadow p-6 rounded-xl border border-outline-variant/10">
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">article</span>
+</div>
+<div>
+<p class="text-xs font-bold text-outline uppercase tracking-wider">Source Analysis</p>
+<h4 class="font-bold text-sm">Global Finance Daily</h4>
+</div>
+</div>
+<span class="bg-tertiary-container text-on-tertiary-fixed px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-tighter">Verified</span>
+</div>
+<div class="h-2 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-r from-primary to-secondary w-[92%]"></div>
+</div>
+<div class="flex justify-between mt-2 text-[10px] font-bold text-outline">
+<span>TRUTH SCORE</span>
+<span>92%</span>
+</div>
+</div>
+<!-- Analysis Card 2 -->
+<div class="bg-surface-container-lowest editorial-shadow p-5 rounded-xl border border-outline-variant/10">
+<span class="material-symbols-outlined text-secondary mb-2">neurology</span>
+<p class="text-[10px] font-bold text-outline uppercase tracking-widest mb-1">Sentiment</p>
+<p class="font-bold text-sm">Neutral Editorial</p>
+</div>
+<!-- Analysis Card 3 -->
+<div class="bg-surface-container-lowest editorial-shadow p-5 rounded-xl border border-outline-variant/10">
+<span class="material-symbols-outlined text-error mb-2">warning</span>
+<p class="text-[10px] font-bold text-outline uppercase tracking-widest mb-1">Red Flags</p>
+<p class="font-bold text-sm">0 Conflicts</p>
+</div>
+</div>
+<!-- Abstract Background Ornament -->
+<div class="absolute -top-12 -right-12 w-64 h-64 bg-primary/5 rounded-full blur-3xl -z-0"></div>
+<div class="absolute -bottom-12 -left-12 w-64 h-64 bg-secondary/5 rounded-full blur-3xl -z-0"></div>
+</div>
+</section>
+<!-- Editorial Content Section -->
+<section class="bg-surface-container-low py-24">
+<div class="max-w-screen-2xl mx-auto px-6">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div class="max-w-2xl">
+<h2 class="text-4xl font-extrabold tracking-tight mb-4">The Digital Curator Framework</h2>
+<p class="text-lg text-on-surface-variant font-body">TruthLens AI employs advanced linguistic modeling and cross-reference protocols to dismantle misinformation before it spreads.</p>
+</div>
+<button class="text-primary font-bold flex items-center gap-2 hover:underline underline-offset-8">
+                        View Methodology <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<!-- Feature 1 -->
+<div class="space-y-4">
+<div class="text-primary">
+<span class="material-symbols-outlined !text-4xl" data-weight="fill">verified_user</span>
+</div>
+<h3 class="text-xl font-bold">Source Transparency</h3>
+<p class="text-on-surface-variant leading-relaxed">Every claim is traced back to its origin with an immutable digital fingerprint, ensuring accountability for every word published.</p>
+</div>
+<!-- Feature 2 -->
+<div class="space-y-4">
+<div class="text-primary">
+<span class="material-symbols-outlined !text-4xl" data-weight="fill">hub</span>
+</div>
+<h3 class="text-xl font-bold">Cross-Network Verification</h3>
+<p class="text-on-surface-variant leading-relaxed">We scan millions of data points across global news networks, government archives, and scientific journals in milliseconds.</p>
+</div>
+<!-- Feature 3 -->
+<div class="space-y-4">
+<div class="text-primary">
+<span class="material-symbols-outlined !text-4xl" data-weight="fill">query_stats</span>
+</div>
+<h3 class="text-xl font-bold">Bias Detection</h3>
+<p class="text-on-surface-variant leading-relaxed">Our AI identifies emotional manipulation and partisan framing, providing you with a sanitized, factual version of events.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Asymmetric Showcase -->
+<section class="py-24 max-w-screen-2xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div class="order-2 lg:order-1">
+<div class="rounded-2xl overflow-hidden shadow-2xl">
+<img alt="Interface" class="w-full object-cover" data-alt="clean minimal dashboard interface showing analytical charts and data visualizations in soft blue tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBikQy-dgdGapP4eNr2KAjN1qXiOhwOhhJXHTrv42J-hyYpP91CPLXKaIQiKMMw2ORf8IyY1FF2MGOqH8f3vCQIVuVGtqtT1z2xJUO-i9bwv3e1S887y-Mz0my4HD7ik7AQnaUasGDY-d7jNrCHuyP9NjP_9MyyX2P8LJqQoVUvNYv2rPSwkYSodyFSydMvk38EgtZZz5EeyfwAH-Ouhz_9vTZX4oSgOInAyvwBLX8vx6Kj8kReAFBFHnk7rUDC1yWDe4i9ejPPzw"/>
+</div>
+</div>
+<div class="order-1 lg:order-2 space-y-6">
+<span class="text-primary font-black uppercase tracking-[0.2em] text-sm">Professional Grade</span>
+<h2 class="text-4xl md:text-5xl font-extrabold leading-tight">Designed for those who cannot afford to be wrong.</h2>
+<p class="text-on-surface-variant text-lg leading-relaxed">From financial analysts to investigative journalists, the TruthLens interface provides a distraction-free environment for deep intellectual work.</p>
+<ul class="space-y-4 pt-4">
+<li class="flex items-center gap-3 font-semibold">
+<span class="material-symbols-outlined text-tertiary-container">check_circle</span>
+                        Real-time API for Newsrooms
+                    </li>
+<li class="flex items-center gap-3 font-semibold">
+<span class="material-symbols-outlined text-tertiary-container">check_circle</span>
+                        Whitelabel Verification Badges
+                    </li>
+<li class="flex items-center gap-3 font-semibold">
+<span class="material-symbols-outlined text-tertiary-container">check_circle</span>
+                        Immutable Audit Logs
+                    </li>
+</ul>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24 px-6">
+<div class="max-w-5xl mx-auto bg-primary py-16 px-12 rounded-3xl text-center text-on-primary relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-white/10 to-transparent pointer-events-none"></div>
+<h2 class="text-3xl md:text-5xl font-extrabold mb-6 relative z-10">Reclaim the Truth Today.</h2>
+<p class="text-primary-fixed/80 text-lg md:text-xl mb-10 max-w-2xl mx-auto relative z-10">Join the thousands of professionals using TruthLens AI to navigate the digital age with clarity.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center relative z-10">
+<button class="px-10 py-4 bg-white text-primary font-bold rounded-md hover:bg-primary-fixed transition-all">Get Started Free</button>
+<button class="px-10 py-4 border border-white/30 text-white font-bold rounded-md hover:bg-white/10 transition-all">Schedule a Demo</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-950 w-full pt-16 pb-8">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="space-y-6">
+<div class="font-['Manrope'] font-bold text-xl uppercase tracking-widest text-blue-900 dark:text-white">
+                    TRUTHLENS AI
+                </div>
+<p class="text-slate-500 max-w-sm font-['Inter'] text-sm leading-relaxed">
+                    Harnessing high-fidelity AI to provide editorial intelligence and source verification for the global information ecosystem.
+                </p>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-8">
+<div class="flex flex-col gap-4">
+<span class="font-bold text-blue-900 dark:text-blue-100 text-sm">Platform</span>
+<a class="text-slate-500 hover:text-blue-900 dark:hover:text-white underline-offset-4 hover:underline transition-all text-sm" href="#">Methodology</a>
+<a class="text-slate-500 hover:text-blue-900 dark:hover:text-white underline-offset-4 hover:underline transition-all text-sm" href="#">API Access</a>
+<a class="text-slate-500 hover:text-blue-900 dark:hover:text-white underline-offset-4 hover:underline transition-all text-sm" href="#">Source Transparency</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-bold text-blue-900 dark:text-blue-100 text-sm">Company</span>
+<a class="text-slate-500 hover:text-blue-900 dark:hover:text-white underline-offset-4 hover:underline transition-all text-sm" href="#">Ethics Policy</a>
+<a class="text-slate-500 hover:text-blue-900 dark:hover:text-white underline-offset-4 hover:underline transition-all text-sm" href="#">Privacy</a>
+<a class="text-slate-500 hover:text-blue-900 dark:hover:text-white underline-offset-4 hover:underline transition-all text-sm" href="#">Careers</a>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8">
+<div class="bg-slate-100 dark:bg-slate-900 h-px w-full my-8"></div>
+<div class="flex flex-col md:flex-row justify-between items-center gap-4 text-slate-500 font-['Inter'] text-sm">
+<span>© 2024 TruthLens AI. The Digital Curator Framework.</span>
+<div class="flex gap-6">
+<a class="hover:text-blue-900 transition-colors" href="#">Twitter</a>
+<a class="hover:text-blue-900 transition-colors" href="#">LinkedIn</a>
+<a class="hover:text-blue-900 transition-colors" href="#">Substack</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

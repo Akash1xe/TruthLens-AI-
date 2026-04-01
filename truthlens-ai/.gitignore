@@ -1,0 +1,41 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Runtime/temp
+tmp/
+temp/
+*.tmp
+
+# Python
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.venv/
+
+# Node
+**/node_modules/
+**/dist/
+**/build/
+**/.turbo/
+**/.next/
+
+# Coverage
+**/coverage/
+**/.coverage
+**/htmlcov/

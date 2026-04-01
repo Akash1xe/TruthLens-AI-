@@ -1,0 +1,32 @@
+services:
+  frontend:
+    build: ./frontend
+    ports:
+      - '5173:5173'
+    depends_on:
+      - express-api
+
+  express-api:
+    build: ./express-api
+    ports:
+      - '3000:3000'
+    environment:
+      FASTAPI_URL: http://fastapi-ai:8000
+      REDIS_URL: redis://redis:6379
+      PORT: 3000
+      NODE_ENV: development
+    depends_on:
+      - fastapi-ai
+      - redis
+
+  fastapi-ai:
+    build: ./fastapi-ai
+    ports:
+      - '8000:8000'
+    env_file:
+      - ./fastapi-ai/.env
+
+  redis:
+    image: redis:alpine
+    ports:
+      - '6379:6379'
